@@ -3,35 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: About | Your business</title>
+  <title>About | Construction Renovation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful about page heading</h1>
+    <p class="site-brand">Construction Renovation</p>
+    <h1>About Our Fictional Remodeling Studio</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
+
   <nav aria-label="Main navigation">
     <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
+
   <main id="main-content">
-    <!-- TODO: Add two original paragraphs about the business and audience,
-         a list of at least 3 values or benefits, and one relevant external link. -->
-    <section>
-      <h2>TODO: Business story</h2>
-      <p>TODO: First paragraph.</p>
-      <p>TODO: Second paragraph.</p>
+    <section aria-labelledby="story-heading">
+      <h2 id="story-heading">Our Studio Story &amp; Who We Serve</h2>
+      <p>
+        Construction Renovation started as a fictional neighborhood planning studio created to solve a common frustration for homeowners and condo owners: getting clear, upfront numbers before committing to an interior remodel. Instead of vague contractor bids, our studio organizes common room upgrades into predictable, fixed-scope packages.
+      </p>
+      <p>
+        Our website is built specifically for local residential property owners who want to compare kitchen, bathroom, living room, and basement refresh options at their own pace before scheduling a walkthrough.
+      </p>
+      <figure>
+        <img src="assets/storefront.svg" alt="Exterior view of the Construction Renovation studio showroom">
+        <figcaption>Our fictional neighborhood planning studio and material sample showroom.</figcaption>
+      </figure>
     </section>
-    <section>
-      <h2>TODO: Values or benefits</h2>
+
+    <section aria-labelledby="values-heading">
+      <h2 id="values-heading">Three Core Values That Guide Every Project</h2>
+      <ul>
+        <li>
+          <strong>Upfront Scope Clarity:</strong> Every package spells out exact materials, fixtures, and labor steps in plain language so homeowners know what is included before work begins.
+        </li>
+        <li>
+          <strong>Realistic Scheduling Windows:</strong> We group work by room type with clear multi-day or multi-week timelines, helping busy households plan around dust, noise, and room closures.
+        </li>
+        <li>
+          <strong>Honest Planning Estimates:</strong> Our sample rates and interactive estimator give visitors a practical starting budget without hidden fees or high-pressure sales tactics.
+        </li>
+      </ul>
+      <p>
+        Ready to check sample numbers for your space? Visit our <a href="products.html">Products &amp; Packages</a> page or send a demo inquiry on our <a href="contact.html">Contact</a> page.
+      </p>
     </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+
+  <footer>
+    <p>Construction Renovation — Fictional student demonstration. No real orders, bookings, or payments are processed.</p>
+  </footer>
 </body>
 </html>
+     
