@@ -15,8 +15,7 @@ Construction Renovation is a fictional interior remodeling studio designed to he
 
 ## Live site
 
-TODO: Add your GitHub Pages site address after publishing.
-
+TODO: https://github.com/Walaxond/cis211-project2/settings/pages
 ## Assets and credits
 
 The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
