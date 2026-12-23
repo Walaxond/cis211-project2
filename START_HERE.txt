@@ -1,0 +1,26 @@
+PROJECT #2 HTML STARTER — ONE PROJECT THROUGH ALL PHASES
+Revised November 14, 2026
+
+There is no separate Lab 6 assignment or workshop submission.
+Final Project #2 due: Saturday, December 19, 2026, at 11:59 p.m. Eastern Time.
+
+1. Read the Project #2 Guide, HTML Workshop, and HTML Walkthrough.
+2. Extract this folder. Do not work inside the ZIP preview.
+3. Create cis211-project2, separate from Project #1 and earlier labs.
+   Already started? Keep your actual work; do not overwrite it with this starter.
+4. Upload the CONTENTS, so index.html and the other three HTML files are at root.
+5. Complete the HTML TODOs yourself. Replace every navigation # and mark the
+   current page with aria-current="page". Use your own fictional business content.
+6. Include two relevant images across the final site, a meaningful data table,
+   credits, and the required labeled demo form.
+7. Keep assets/form-demo.js and the wrapper IDs. All form controls and the submit
+   button stay inside fieldset#demo-fields. The helper is not your JS feature.
+8. Edit and commit in GitHub; publish with GitHub Pages and test the actual site.
+9. Continue the same repository in the CSS and JavaScript phases. Add styles.css
+   and script.js then; no extra HTML-only ZIP, report, or screenshot upload is due.
+10. Submit only the finished Project #2 through its Brightspace assignment,
+    following its guide. Keep private reports/evidence out of the public repository.
+
+Project #2 is NOT AI-permitted. Project #1 has separate AI permissions.
+No app.py, Python notebook, paid subscription, API key, database, or real form
+receiver is needed. Keep source and test data fictional and public-safe.
