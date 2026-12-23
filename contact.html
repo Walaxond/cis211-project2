@@ -3,48 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Contact | Your business</title>
+  <title>Contact | Construction Renovation</title>
+  <link rel="stylesheet" href="styles.css">
   <script src="assets/form-demo.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful contact page heading</h1>
+    <p class="site-brand">Construction Renovation</p>
+    <h1>Studio Hours &amp; Sample Project Inquiry</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
+
   <nav aria-label="Main navigation">
     <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
     </ul>
   </nav>
+
   <main id="main-content">
-    <section>
-      <h2>TODO: Fictional opening hours</h2>
-      <!-- TODO: Add a table with a caption, appropriate th headings,
-           and at least 3 body rows. -->
+    <section aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Fictional Studio Hours &amp; Service Area</h2>
+      <p>
+        Our fictional planning desk reviews room layout questions and sample package requests during regular studio hours. All addresses, schedules, and responses on this site are fictional demonstrations.
+      </p>
+      <ul>
+        <li><strong>Monday – Friday:</strong> 9:00 AM – 6:00 PM (Showroom &amp; Virtual Planning)</li>
+        <li><strong>Saturday:</strong> 10:00 AM – 3:00 PM (Material Sample Viewing)</li>
+        <li><strong>Sunday:</strong> Closed</li>
+        <li><strong>Service Area:</strong> Fictional Metro Residential District (within 20 miles of 412 Oakwood Ave, Suite B)</li>
+      </ul>
     </section>
-    <section aria-labelledby="contact-title">
-      <h2 id="contact-title">Practice a customer inquiry</h2>
-      <p id="demo-note">Demo only. Use fictional information. This page does not send messages.</p>
-      <!-- Keep these IDs, the disabled attribute, and the helper script unchanged. -->
-      <form id="contact-demo" aria-describedby="demo-note">
-        <fieldset id="demo-fields" disabled>
-          <legend>Your sample inquiry</legend>
-          <!-- TODO: Inside this fieldset add four required, labeled controls:
-               name (text), email (email), topic (select with blank first option
-               and at least 3 real choices), and message (textarea, minlength 10).
-               Each control needs a unique id and a name attribute.
-               Add a button with type="submit" and the text "Check demo form". -->
-        </fieldset>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Demo Renovation Inquiry Form</h2>
+      <p class="demo-notice">
+        <strong>Demo Notice:</strong> This form is a local student demonstration only. Submitting it validates your entries on this page, and <strong>no real message is sent, no booking is created, and no personal data is stored</strong>. Please use fictional contact details only.
+      </p>
+
+      <form id="demo-contact-form" data-demo-form novalidate>
+        <div class="form-group">
+          <label for="contact-name">Your Name (Fictional)</label>
+          <input type="text" id="contact-name" name="name" required placeholder="e.g., Jordan Taylor">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Email Address (Fictional)</label>
+          <input type="email" id="contact-email" name="email" required placeholder="e.g., jordan@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-topic">Project Topic</label>
+          <select id="contact-topic" name="topic" required>
+            <option value="">-- Select a renovation topic --</option>
+            <option value="kitchen-package">Kitchen Cabinet &amp; Counter Refresh</option>
+            <option value="bathroom-package">Bathroom Vanity &amp; Tile Update</option>
+            <option value="flooring-basement">Living Room Flooring or Basement Finish</option>
+            <option value="estimate-question">General Sample Estimate Question</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Project Details (minimum 10 characters)</label>
+          <textarea id="contact-message" name="message" rows="5" minlength="10" required placeholder="Describe your fictional room size, preferred package, or timeline question..."></textarea>
+        </div>
+
+        <button type="submit">Validate Demo Inquiry</button>
       </form>
-      <p id="demo-status" role="status">Demo only. Use fictional information.</p>
-      <noscript><p>The demo form is unavailable because JavaScript is disabled. No information will be sent.</p></noscript>
+
+      <div id="form-feedback" class="result-box" aria-live="polite"></div>
     </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+
+  <footer>
+    <p>Construction Renovation — Fictional student demonstration. No real orders, bookings, or payments are processed.</p>
+  </footer>
 </body>
 </html>
+      
