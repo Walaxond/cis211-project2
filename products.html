@@ -1,36 +1,124 @@
-<!doctype html>
+ <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Products | Your business</title>
+  <title>Products &amp; Packages | Construction Renovation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful products or services page heading</h1>
+    <p class="site-brand">Construction Renovation</p>
+    <h1>Interior Renovation Packages &amp; Sample Estimates</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
+
   <nav aria-label="Main navigation">
     <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" aria-current="page">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
+
   <main id="main-content">
-    <!-- TODO: Add at least four named products or services with meaningful
-         details. Label sample prices as fictional. Use clear headings and
-         lists or other suitable semantic HTML. Do not build a real checkout. -->
-    <section>
-      <h2>TODO: Our products or services</h2>
-      <p>TODO: Explain the choices available to your intended audience.</p>
+    <section aria-labelledby="packages-heading">
+      <h2 id="packages-heading">Explore Our Four Renovation Packages</h2>
+      <p>Filter our fixed-scope interior packages by room category to compare what is included in each service.</p>
+
+      <div class="filter-controls" role="group" aria-label="Filter renovation packages by room category">
+        <button type="button" class="filter-btn active" data-category="all">All Packages</button>
+        <button type="button" class="filter-btn" data-category="kitchen">Kitchen</button>
+        <button type="button" class="filter-btn" data-category="bathroom">Bathroom</button>
+        <button type="button" class="filter-btn" data-category="living">Living Space</button>
+        <button type="button" class="filter-btn" data-category="basement">Basement</button>
+        <button type="button" class="filter-btn" data-category="outdoor">Outdoor Deck (Test Empty)</button>
+      </div>
+
+      <p id="filter-status" class="status-message" aria-live="polite">Showing all 4 renovation packages.</p>
+
+      <ul class="package-list" id="package-list">
+        <li class="package-card" data-category="kitchen">
+          <h3>Kitchen Cabinet &amp; Counter Refresh</h3>
+          <p class="package-meta"><strong>Category:</strong> Kitchen | <strong>Sample Rate:</strong> $4,500 base per kitchen</p>
+          <p>Includes cabinet door refacing, brushed nickel hardware, sink fixture swap, and laminate or quartz countertop installation.</p>
+          <ul>
+            <li>Estimated timeline: 1 to 2 weeks</li>
+            <li>Best for: Dated layouts that do not require moving plumbing lines</li>
+          </ul>
+        </li>
+
+        <li class="package-card" data-category="bathroom">
+          <h3>Bathroom Vanity &amp; Tile Update</h3>
+          <p class="package-meta"><strong>Category:</strong> Bathroom | <strong>Sample Rate:</strong> $3,200 base per bathroom</p>
+          <p>Includes single or double vanity replacement, LED mirror lighting, low-flow toilet install, and porcelain floor and backsplash tiling.</p>
+          <ul>
+            <li>Estimated timeline: 1 week</li>
+            <li>Best for: Full or half baths needing modern moisture-resistant finishes</li>
+          </ul>
+        </li>
+
+        <li class="package-card" data-category="living">
+          <h3>Living Room Flooring &amp; Trim</h3>
+          <p class="package-meta"><strong>Category:</strong> Living Space | <strong>Sample Rate:</strong> $12 per sq ft</p>
+          <p>Includes subfloor leveling, engineered hardwood or luxury vinyl plank (LVP) installation, and painted MDF baseboard molding.</p>
+          <ul>
+            <li>Estimated timeline: 3 to 5 days</li>
+            <li>Best for: Open living areas, hallways, and bedrooms</li>
+          </ul>
+        </li>
+
+        <li class="package-card" data-category="basement">
+          <h3>Basement Drywall &amp; Lighting Finish</h3>
+          <p class="package-meta"><strong>Category:</strong> Basement | <strong>Sample Rate:</strong> $28 per sq ft</p>
+          <p>Includes perimeter framing, moisture-barrier insulation, drywall hanging, recessed LED ceiling lights, and two coats of interior paint.</p>
+          <ul>
+            <li>Estimated timeline: 2 to 3 weeks</li>
+            <li>Best for: Unfinished basements converting into a family room or home office</li>
+          </ul>
+        </li>
+      </ul>
     </section>
-    <!-- Later: add space for two useful student-written JavaScript features
-         after the JavaScript lessons. Do not count the supplied form helper. -->
-  </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
-</body>
-</html>
+
+    <section aria-labelledby="estimator-heading">
+      <h2 id="estimator-heading">Sample Project Cost Estimator</h2>
+      <p>Select a renovation package and enter the number of rooms or square feet to generate a fictional planning estimate.</p>
+
+      <form id="estimator-form" novalidate>
+        <div class="form-group">
+          <label for="package-select">Renovation Package</label>
+          <select id="package-select" name="package">
+            <option value="">-- Choose a package --</option>
+            <option value="kitchen" data-rate="4500" data-unit="room">Kitchen Cabinet &amp; Counter Refresh ($4,500 / room)</option>
+            <option value="bathroom" data-rate="3200" data-unit="room">Bathroom Vanity &amp; Tile Update ($3,200 / room)</option>
+            <option value="living" data-rate="12" data-unit="sq ft">Living Room Flooring &amp; Trim ($12 / sq ft)</option>
+            <option value="basement" data-rate="28" data-unit="sq ft">Basement Drywall &amp; Lighting Finish ($28 / sq ft)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="quantity-input" id="quantity-label">Quantity (Rooms or Square Feet)</label>
+          <input type="number" id="quantity-input" name="quantity" min="1" step="1" placeholder="e.g., 1 or 250">
+        </div>
+
+        <button type="submit">Calculate Sample Estimate</button>
+      </form>
+
+      <div id="estimator-result" class="result-box" aria-live="polite">
+        <p>Select a package and enter a positive number above to preview a sample fictional estimate.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">Package Comparison Matrix</h2>
+      <div class="table-wrapper">
+        <table>
+          <caption>Side-by-side comparison of fictional interior renovation packages, pricing units, and timelines</caption>
+          <thead>
+            <tr>
+              <th scope="col">Service Package</th>
+              <th scope="col">Room Category</th>
+              <th scope=
